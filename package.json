@@ -1,0 +1,11 @@
+{
+  "name": "com.llib.uioutline",
+  "version": "1.0.0",
+  "displayName": "UI Outline",
+  "description": "UGUI 이미지에 아웃라인을 그리는 간단한 기능입니다.",
+  "unity": "2022.0",
+  "author": {
+    "name": "LUMOS",
+    "email": "lumos5934@gmail.com"
+  }
+}
