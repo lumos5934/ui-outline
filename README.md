@@ -10,7 +10,9 @@ UI Outline는 UI `Image`의 스프라이트 형태를 따라 외곽선을 렌더
 
 ## Usage
 
-[사진]
+<img width="257" height="129" alt="image" src="https://github.com/user-attachments/assets/9a5f8d66-eb18-4eac-9086-aa196325dca7" /> <br>
+<img width="904" height="134" alt="image" src="https://github.com/user-attachments/assets/f5f5c9b1-5911-42e3-93d8-c6c6c54a5a84" />
+
 
 `Image` 컴포넌트가 있는 오브젝트에 `UI Outline`를 추가하고, 색상과 두께를 설정합니다.
 
